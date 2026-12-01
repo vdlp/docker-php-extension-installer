@@ -3,6 +3,11 @@
 [![GitHub Registry pulls](https://raw.githubusercontent.com/mlocati/docker-php-extension-installer/refs/heads/assets/resources/ghcr-badge.svg)](https://github.com/mlocati/docker-php-extension-installer/pkgs/container/php-extension-installer)
 [![Check updates](https://github.com/mlocati/docker-php-extension-installer/actions/workflows/check-updates.yml/badge.svg)](https://github.com/mlocati/docker-php-extension-installer/actions/workflows/check-updates.yml)
 
+> [!NOTE]
+> A new version of this project is being developed at [mlocati/install-php-extensions](https://github.com/mlocati/install-php-extensions).
+> It's a rewrite in PHP that also works outside of the official PHP Docker images (for example, with the PHP installed by APT or APK).
+> It's not ready for production yet, but feedback is very welcome!
+
 # Easy installation of PHP extensions in official PHP Docker images
 
 This repository contains a script that can be used to easily install a PHP extension inside the [official PHP Docker images](https://hub.docker.com/_/php/).
@@ -351,7 +356,7 @@ install-php-extensions @fix_letsencrypt
 | rdkafka |  | &check; | &check; | &check; | &check; | &check; | &check; | &check; | &check; | &check; | &check; | &check; | &check; | &check; |
 | recode |  |  |  |  |  |  |  |  | &check; | &check; | &check; | &check; | &check; | &check; |
 | redis |  | &check; | &check; | &check; | &check; | &check; | &check; | &check; | &check; | &check; | &check; | &check; | &check; | &check; |
-| relay |  | &check; | &check; | &check; | &check; | &check; | &check; | &check; |  |  |  |  |  |  |
+| relay[*](#special-requirements-for-relay) | &check; | &check; | &check; | &check; | &check; | &check; | &check; | &check; |  |  |  |  |  |  |
 | rrd |  | &check; | &check; | &check; | &check; | &check; | &check; | &check; | &check; | &check; | &check; | &check; | &check; | &check; |
 | saxon[*](#special-requirements-for-saxon) |  | &check; | &check; | &check; | &check; | &check; | &check; | &check; | &check; | &check; | &check; | &check; |  |  |
 | seasclick[*](#special-requirements-for-seasclick) |  | &check; | &check; | &check; | &check; | &check; | &check; | &check; | &check; | &check; | &check; | &check; | &check; | &check; |
@@ -524,6 +529,7 @@ Some extensions have special requirements:
 | <a name="special-requirements-for-pdo_snowflake"></a>pdo_snowflake | &bull; Not available in `alpine` docker images<br />&bull; Not available in `jessie` docker images |
 | <a name="special-requirements-for-phpy"></a>phpy | Not available in `buster` docker images |
 | <a name="special-requirements-for-pthreads"></a>pthreads | Requires images with PHP compiled with thread-safety enabled (`zts`) |
+| <a name="special-requirements-for-relay"></a>relay | &bull; Not available in `8.6-bookworm` docker images<br />&bull; Not available in `8.6-alpine` docker images |
 | <a name="special-requirements-for-saxon"></a>saxon | &bull; Not available in `alpine3.7` docker images<br />&bull; Not available in `alpine3.8` docker images<br />&bull; Not available in `alpine3.9` docker images<br />&bull; Not available in `alpine3.10` docker images<br />&bull; Not available in `alpine3.11` docker images<br />&bull; Not available in `7.2-alpine` docker images<br />&bull; Not available in `7.3-alpine` docker images<br />&bull; Not available in `7.4-alpine` docker images |
 | <a name="special-requirements-for-seasclick"></a>seasclick | &bull; Not available in `alpine3.23` docker images<br />&bull; Not available in `alpine3.24` docker images |
 | <a name="special-requirements-for-simdjson"></a>simdjson | &bull; Not available in `jessie` docker images<br />&bull; Not available in `stretch` docker images |
