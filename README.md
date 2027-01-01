@@ -3,10 +3,11 @@
 [![GitHub Registry pulls](https://raw.githubusercontent.com/mlocati/docker-php-extension-installer/refs/heads/assets/resources/ghcr-badge.svg)](https://github.com/mlocati/docker-php-extension-installer/pkgs/container/php-extension-installer)
 [![Check updates](https://github.com/mlocati/docker-php-extension-installer/actions/workflows/check-updates.yml/badge.svg)](https://github.com/mlocati/docker-php-extension-installer/actions/workflows/check-updates.yml)
 
-> [!NOTE]
-> A new version of this project is being developed at [mlocati/install-php-extensions](https://github.com/mlocati/install-php-extensions).
-> It's a rewrite in PHP that also works outside of the official PHP Docker images (for example, with the PHP installed by APT or APK).
-> It's not ready for production yet, but feedback is very welcome!
+> [!WARNING]
+> **This project is discontinued**: please use its successor, [mlocati/install-php-extensions](https://github.com/mlocati/install-php-extensions).
+> It's a rewrite in PHP that also works outside of the official PHP Docker images (for example, with the PHP installed by APT, APK, DNF or Homebrew), and it can install the extensions published on Packagist.
+> This project won't receive new features, fixes, or support for new PHP versions and new extensions.
+> See [how to switch](https://github.com/mlocati/install-php-extensions#transition-from-docker-php-extension-installer).
 
 # Easy installation of PHP extensions in official PHP Docker images
 
@@ -620,7 +621,7 @@ Feel free to subscribe to it to receive failure notifications.
 
 ## How to contribute
 
-See the [`CONTRIBUTING.md`](https://github.com/mlocati/docker-php-extension-installer/blob/master/CONTRIBUTING.md) file.
+This project is discontinued: please contribute to [mlocati/install-php-extensions](https://github.com/mlocati/install-php-extensions) instead.
 
 
 ## For the maintainers
